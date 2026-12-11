@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "flash-list-android-horizontal-jump",
+    "slug": "flash-list-android-horizontal-jump",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.flashlisthorizontaljump"
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false,
+      "package": "com.example.flashlisthorizontaljump"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "flash-list-android-horizontal-jump",
+  "version": "1.0.0",
+  "license": "MIT",
+  "main": "index.ts",
+  "dependencies": {
+    "@shopify/flash-list": "2.3.3",
+    "expo": "~58.1.2",
+    "react": "19.3.0",
+    "react-native": "0.88.2"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios"
+  },
+  "private": true
+}
